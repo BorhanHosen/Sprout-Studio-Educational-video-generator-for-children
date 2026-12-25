@@ -1,0 +1,239 @@
+{
+  "mascot": [
+    {
+      "key": "point-top-left",
+      "file": "/mascot/point-top-left.png",
+      "label": "Point Top Left",
+      "tags": [
+        "point top left"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "key": "car",
+      "file": "/objects/car.png",
+      "label": "Car",
+      "tags": [
+        "car"
+      ]
+    },
+    {
+      "key": "bus",
+      "file": "/objects/bus.png",
+      "label": "Bus",
+      "tags": [
+        "bus"
+      ]
+    },
+    {
+      "key": "truck",
+      "file": "/objects/truck.png",
+      "label": "Truck",
+      "tags": [
+        "truck"
+      ]
+    },
+    {
+      "key": "train",
+      "file": "/objects/train.png",
+      "label": "Train",
+      "tags": [
+        "train"
+      ]
+    },
+    {
+      "key": "plane",
+      "file": "/objects/plane.png",
+      "label": "Plane",
+      "tags": [
+        "plane"
+      ]
+    }
+  ],
+  "backgrounds": [
+    {
+      "key": "alphabet-1080x1920",
+      "file": "/backgrounds/alphabet-1080x1920.png",
+      "label": "Alphabet 1080x1920",
+      "orientation": "landscape",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "key": "1920x1080",
+      "file": "/backgrounds/1920x1080.png",
+      "label": "1920x1080",
+      "orientation": "landscape",
+      "width": 1672,
+      "height": 941
+    }
+  ],
+  "music": [
+    {
+      "key": "tiny-tunes-for-toddlers-3",
+      "file": "/music/tiny-tunes-for-toddlers-3.mp3",
+      "label": "Tiny Tunes For Toddlers (3)",
+      "tags": [
+        "tiny tunes for toddlers (3)"
+      ]
+    }
+  ],
+  "watermarks": [],
+  "voiceTracks": [
+    {
+      "key": "fruits-names",
+      "file": "/voiceTracks/fruits-names.wav",
+      "label": "Fruits names",
+      "tags": [
+        "fruits names"
+      ]
+    },
+    {
+      "key": "fruits-names-1",
+      "file": "/voiceTracks/fruits-names-1.wav",
+      "label": "Fruits names",
+      "tags": [
+        "fruits names"
+      ]
+    },
+    {
+      "key": "color-names",
+      "file": "/voiceTracks/color-names.wav",
+      "label": "Color Names",
+      "tags": [
+        "color names"
+      ]
+    },
+    {
+      "key": "color-names-1",
+      "file": "/voiceTracks/color-names-1.wav",
+      "label": "Color Names",
+      "tags": [
+        "color names"
+      ]
+    },
+    {
+      "key": "animal-names",
+      "file": "/voiceTracks/animal-names.wav",
+      "label": "Animal Names",
+      "tags": [
+        "animal names"
+      ]
+    },
+    {
+      "key": "animal-names-1",
+      "file": "/voiceTracks/animal-names-1.wav",
+      "label": "Animal Names",
+      "tags": [
+        "animal names"
+      ]
+    },
+    {
+      "key": "vehicle-names",
+      "file": "/voiceTracks/vehicle-names.wav",
+      "label": "Vehicle Names",
+      "tags": [
+        "vehicle names"
+      ]
+    },
+    {
+      "key": "shape-names",
+      "file": "/voiceTracks/shape-names.wav",
+      "label": "Shape Names",
+      "tags": [
+        "shape names"
+      ]
+    }
+  ],
+  "channelLogos": [
+    {
+      "key": "chatgpt-image-aug-11-2026-03-27-24-am-copy",
+      "file": "/channelLogos/chatgpt-image-aug-11-2026-03-27-24-am-copy.png",
+      "label": "ChatGPT Image Aug 11, 2026, 03 27 24 AM Copy",
+      "tags": [
+        "chatgpt image aug 11",
+        "2026",
+        "03 27 24 am copy"
+      ]
+    },
+    {
+      "key": "chatgpt-image-aug-11-2026-03-27-24-am-copy-1",
+      "file": "/channelLogos/chatgpt-image-aug-11-2026-03-27-24-am-copy-1.png",
+      "label": "ChatGPT Image Aug 11, 2026, 03 27 24 AM Copy",
+      "tags": [
+        "chatgpt image aug 11",
+        "2026",
+        "03 27 24 am copy"
+      ]
+    },
+    {
+      "key": "chatgpt-image-aug-11-2026-03-27-24-am-copy-2",
+      "file": "/channelLogos/chatgpt-image-aug-11-2026-03-27-24-am-copy-2.png",
+      "label": "ChatGPT Image Aug 11, 2026, 03 27 24 AM Copy",
+      "tags": [
+        "chatgpt image aug 11",
+        "2026",
+        "03 27 24 am copy"
+      ]
+    },
+    {
+      "key": "chatgpt-image-aug-11-2026-03-27-24-am-copy-3",
+      "file": "/channelLogos/chatgpt-image-aug-11-2026-03-27-24-am-copy-3.png",
+      "label": "ChatGPT Image Aug 11, 2026, 03 27 24 AM Copy",
+      "tags": [
+        "chatgpt image aug 11",
+        "2026",
+        "03 27 24 am copy"
+      ]
+    },
+    {
+      "key": "chatgpt-image-aug-11-2026-03-27-24-am-copy-4",
+      "file": "/channelLogos/chatgpt-image-aug-11-2026-03-27-24-am-copy-4.png",
+      "label": "ChatGPT Image Aug 11, 2026, 03 27 24 AM Copy",
+      "tags": [
+        "chatgpt image aug 11",
+        "2026",
+        "03 27 24 am copy"
+      ]
+    },
+    {
+      "key": "chatgpt-image-aug-11-2026-03-27-24-am-copy-5",
+      "file": "/channelLogos/chatgpt-image-aug-11-2026-03-27-24-am-copy-5.png",
+      "label": "ChatGPT Image Aug 11, 2026, 03 27 24 AM Copy",
+      "tags": [
+        "chatgpt image aug 11",
+        "2026",
+        "03 27 24 am copy"
+      ]
+    },
+    {
+      "key": "chatgpt-image-aug-11-2026-03-27-24-am-copy-6",
+      "file": "/channelLogos/chatgpt-image-aug-11-2026-03-27-24-am-copy-6.png",
+      "label": "ChatGPT Image Aug 11, 2026, 03 27 24 AM Copy",
+      "tags": [
+        "chatgpt image aug 11",
+        "2026",
+        "03 27 24 am copy"
+      ]
+    },
+    {
+      "key": "chatgpt-image-aug-11-2026-03-27-24-am",
+      "file": "/channelLogos/chatgpt-image-aug-11-2026-03-27-24-am.png",
+      "label": "ChatGPT Image Aug 11, 2026, 03 27 24 AM",
+      "tags": [
+        "chatgpt image aug 11",
+        "2026",
+        "03 27 24 am"
+      ]
+    },
+    {
+      "key": "logo",
+      "file": "/channelLogos/logo.png",
+      "label": "Logo",
+      "tags": [
+        "logo"
+      ]
+    }
+  ]
+}
