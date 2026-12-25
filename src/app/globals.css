@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
+
+:root {
+  --paper: #F7F6FB;
+  --panel: #FFFFFF;
+  --panel-soft: #FBFAFE;
+  --ink: #211F36;
+  --ink-soft: #6B6884;
+  --ink-faint: #A5A2BC;
+  --line: #E4E1F0;
+  --line-strong: #D3CFE6;
+  --violet: #6C5CE7;
+  --violet-dark: #5642D6;
+  --violet-wash: #EFEBFF;
+  --amber: #F2A93B;
+  --amber-wash: #FDF1DC;
+  --teal: #17A398;
+  --teal-wash: #E1F5F2;
+  --coral: #F0616B;
+  --coral-wash: #FCE6E7;
+  --sky: #3AA0E8;
+  --sky-wash: #E5F2FC;
+  --grass: #5FB85A;
+  --grass-wash: #EBF6EA;
+  --slate: #5B6480;
+  --slate-wash: #EAEBF2;
+}
+
+[data-theme='dark'] {
+  --paper: #171429;
+  --panel: #1F1B38;
+  --panel-soft: #262143;
+  --ink: #F1EFFB;
+  --ink-soft: #B3AFD4;
+  --ink-faint: #7C77A3;
+  --line: #332C56;
+  --line-strong: #443A6C;
+  --violet: #8477F2;
+  --violet-dark: #9A8FFF;
+  --violet-wash: #2C2657;
+  --amber: #F5B75A;
+  --amber-wash: #3A2E1E;
+  --teal: #3FCDBE;
+  --teal-wash: #173733;
+  --coral: #F4808A;
+  --coral-wash: #3B2029;
+  --sky: #5EB4F2;
+  --sky-wash: #1C2C3E;
+  --grass: #7ECB79;
+  --grass-wash: #1F3320;
+  --slate: #9BA1C4;
+  --slate-wash: #272341;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.display {
+  font-family: 'Fredoka', sans-serif;
+}
+
+.mono {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 3px;
+}

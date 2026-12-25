@@ -1,0 +1,41 @@
+{
+  "name": "sprout-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sprout Studio — JSON-driven kids educational video builder (Next.js + Remotion)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "remotion:studio": "remotion studio src/remotion/Root.tsx",
+    "render": "tsx scripts/render.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.190",
+    "@remotion/cli": "^4.0.190",
+    "@remotion/media-utils": "^4.0.190",
+    "@remotion/player": "^4.0.190",
+    "@remotion/renderer": "^4.0.190",
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.190",
+    "say": "^0.16.0",
+    "zod": "^4.4.3",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "tsx": "^4.19.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  }
+}
